@@ -20,7 +20,7 @@ I build Android apps with Flutter and Dart, and the APIs behind them.
 
 ### 🍼 Tummy Timer
 
-**Baby feed log for Android**
+**Baby feed log for Android, built with Flutter**
 
 Log breast, bottle and solid feeds with one tap, track pumping and the
 freezer total, and follow growth on WHO growth curves. A reminder tells you
