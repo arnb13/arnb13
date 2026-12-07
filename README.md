@@ -78,7 +78,7 @@ Prompt an upgrade, or download a new APK from a link.
 <td width="50%" valign="top">
 
 **[🏫 FlutterSchoolManagement](https://github.com/arnb13/FlutterSchoolManagement)**<br />
-A school management app, with a [Python backend](https://github.com/arnb13/flutter-school-management-backend).
+A school management app.
 
 </td>
 </tr>
