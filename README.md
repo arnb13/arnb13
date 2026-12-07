@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=900&color=0175C2&center=true&vCenter=true&width=560&lines=Building+cross-platform+apps+with+Flutter+%26+Dart;Maker+of+Tummy+Timer+on+Google+Play;Author+of+hint_kit+on+pub.dev" alt="Building cross-platform apps with Flutter and Dart" />
 
-I build cross-platform apps with Flutter and Dart, and the APIs behind them, at **ACI Limited**.
+I build cross-platform apps with Flutter and Dart at **ACI Limited**.
 
 [![Website](https://img.shields.io/badge/Website-nafisarnob.vercel.app-0A66C2?style=for-the-badge&logo=vercel&logoColor=white)](https://nafisarnob.vercel.app/)
 [![Google Play](https://img.shields.io/badge/Google_Play-Tummy_Timer-414141?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tummytimer)
